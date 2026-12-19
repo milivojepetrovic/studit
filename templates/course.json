@@ -1,0 +1,19 @@
+{
+  "name": "<course display name>",
+  "audience": "experienced practitioner",
+  "sources": [
+    { "file": "<primary source>.pdf", "slug": "<primary-slug>", "roles": ["primary"], "version": "<edition/version, date>" },
+    { "file": "<supporting source>.pdf", "slug": "<supporting-slug>", "roles": ["clarifying", "exam"], "version": "<edition/version, date>" }
+  ],
+  "exam": {
+    "name": "<exam code/name>",
+    "domains": [
+      { "id": "D1", "name": "<domain name>", "weight": 50 },
+      { "id": "D2", "name": "<domain name>", "weight": 50 }
+    ],
+    "pass_mark_pct": 75,
+    "duration_min": 180,
+    "question_count": 75,
+    "question_style": "<e.g. long scenario, 4–5 plausible options, single or select-TWO/THREE>"
+  }
+}

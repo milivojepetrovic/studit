@@ -1,0 +1,9 @@
+# Course data: private, copyrighted, user-managed. Never commit to the engine.
+.courses/
+
+# Local-only Claude Code settings (skills and agents ARE committed)
+.claude/settings.local.json
+
+__pycache__/
+*.pyc
+.DS_Store
